@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucas Pereira — Computer Science & Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#" class="logo">&lt;/&gt; Lucas<span>.dev</span></a>
+        <div class="nav-links">
+          <a href="#sobre">Sobre</a><a href="#skills">Skills</a
+          ><a href="#percurso">Percurso</a><a href="#faq">FAQ</a
+          ><a href="#contacto">Contacto</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px">
+          <a
+            href="#contacto"
+            class="btn btn-primary"
+            style="padding: 10px 20px; font-size: 14px"
+            >Contactar-me <i class="fa-solid fa-arrow-up-right"></i
+          ></a>
+          <button class="nav-toggle" id="navToggle">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#sobre">Sobre</a><a href="#skills">Skills</a
+        ><a href="#percurso">Percurso</a><a href="#faq">FAQ</a
+        ><a href="#contacto">Contacto</a>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="badge reveal">
+            <i class="fa-solid fa-graduation-cap"></i> A ESTUDAR ENGENHARIA
+            INFORMÁTICA
+          </div>
+          <h1 class="reveal">
+            Olá, sou <span class="grad-text">Lucas</span>.<br />Engenheiro de
+            Software focado em código limpo e performance.
+          </h1>
+          <p class="lead reveal">
+            Estudante de Engenharia Informática na NOVA FCT (Lisboa), com base
+            sólida em desenvolvimento web, sistemas e programação. De momento,
+            quero me focar em concluir o curso com sucesso, se eventualmente
+            tiver oportunidades de aprendizado. aparecer uma boa oportunidade
+            estarei disposto a conversar.
+          </p>
+          <div class="hero-ctas reveal">
+            <a href="#contacto" class="btn btn-primary"
+              >Ver disponibilidade <i class="fa-solid fa-arrow-right"></i></a
+            ><a href="#percurso" class="btn btn-outline"
+              >Ver percurso <i class="fa-solid fa-arrow-down"></i
+            ></a>
+          </div>
+          <div class="stack-row reveal">
+            <div>
+              <div class="stack-label">Tecnologias principais</div>
+              <div class="stack-icons">
+                <i class="fa-brands fa-html5" style="color: #e44d26"></i
+                ><i class="fa-brands fa-css3-alt" style="color: #2965f1"></i
+                ><i class="fa-brands fa-js" style="color: #f0db4f"></i
+                ><i class="fa-brands fa-python" style="color: #4b8bbe"></i
+                ><i class="fa-brands fa-java" style="color: #ea2d2e"></i
+                ><i class="fa-brands fa-docker" style="color: #4a6ff5"></i
+                ><i class="fa-brands fa-github" style="color: #f5f6fa"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal" id="heroVisual">
+          <div class="hero-fallback-blob" id="heroFallbackBlob"></div>
+          <canvas id="heroCanvas"></canvas>
+          <div class="code-card">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <pre id="typedCode"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="stats">
+      <div class="stat reveal">
+        <div class="num" data-target="3">0</div>
+        <div class="lbl">Anos de curso</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num" data-target="11" data-suffix="+">0</div>
+        <div class="lbl">Linguagens & Ferramentas</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num" data-target="1">0</div>
+        <div class="lbl">Intercâmbio Erasmus</div>
+      </div>
+      <div class="stat reveal">
+        <div class="num" data-target="2027">0</div>
+        <div class="lbl">Conclusão prevista</div>
+      </div>
+    </div>
+    <section id="sobre">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow">Porquê contratar-me</div>
+          <h2>O que trago para a equipa</h2>
+          <p>
+            Formação técnica sólida, experiência internacional e vontade genuína
+            de resolver problemas com código.
+          </p>
+        </div>
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="ic"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Base académica forte</h3>
+            <p>
+              Engenharia Informática na NOVA FCT, uma das melhores faculdades do
+              país em Informática, onde trata-se do primeiro curso superior de
+              Engenharia Informática criado em Portugal — com fundamentos
+              sólidos em algoritmos, sistemas e engenharia de software.
+            </p>
+          </div>
+          <div class="card reveal">
+            <div class="ic"><i class="fa-solid fa-earth-europe"></i></div>
+            <h3>Experiência internacional</h3>
+            <p>
+              Participei no programa Erasmus na Polónia, o que reforçou a minha
+              adaptabilidade, autonomia e capacidade de trabalhar em contextos
+              multiculturais.
+            </p>
+          </div>
+          <div class="card reveal">
+            <div class="ic"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Stack versátil</h3>
+            <p>
+              Confortável a transitar entre frontend, backend e sistemas de mais
+              baixo nível — de HTML/CSS/JS a Java, Python, C, SQL e Docker.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="skills"
+      style="
+        background: var(--bg-1);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      "
+    >
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow">Skills</div>
+          <h2>Tecnologias com que trabalho</h2>
+        </div>
+        <div class="skills-groups">
+          <div class="skill-group reveal">
+            <h3>Linguagens de programação</h3>
+            <div class="pill-row">
+              <div class="pill"><i class="fa-brands fa-html5"></i> HTML5</div>
+              <div class="pill"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+              <div class="pill"><i class="fa-brands fa-js"></i> JavaScript</div>
+              <div class="pill"><i class="fa-brands fa-java"></i> Java</div>
+              <div class="pill"><i class="fa-brands fa-python"></i> Python</div>
+              <div class="pill"><i class="fa-solid fa-code"></i> C</div>
+              <div class="pill"><i class="fa-solid fa-code"></i> OCaml</div>
+              <div class="pill">
+                <i class="fa-solid fa-microchip"></i> Assembly
+              </div>
+              <div class="pill"><i class="fa-brands fa-php"></i> PHP</div>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Ferramentas & Dados</h3>
+            <div class="pill-row">
+              <div class="pill"><i class="fa-solid fa-database"></i> SQL</div>
+              <div class="pill"><i class="fa-brands fa-docker"></i> Docker</div>
+              <div class="pill">
+                <i class="fa-brands fa-microsoft"></i> Microsoft Office
+              </div>
+              <div class="pill"><i class="fa-brands fa-git-alt"></i> Git</div>
+              <div class="pill"><i class="fa-brands fa-github"></i> GitHub</div>
+            </div>
+            <h3 style="margin-top: 32px">Idiomas & Soft Skills</h3>
+            <div class="pill-row">
+              <div class="pill">
+                <i class="fa-solid fa-comments"></i> Português (nativo)
+              </div>
+              <div class="pill">
+                <i class="fa-solid fa-comments"></i> Espanhol
+              </div>
+              <div class="pill">
+                <i class="fa-solid fa-comments"></i> Inglês
+              </div>
+              <div class="pill">
+                <i class="fa-solid fa-people-group"></i> Trabalho em equipa
+              </div>
+              <div class="pill">
+                <i class="fa-solid fa-globe"></i> Adaptabilidade (Erasmus)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="percurso">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow">Percurso académico</div>
+          <h2>A minha formação</h2>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <div class="tl-date">Set 2023 — Jul 2027 (previsto)</div>
+            <h3>Licenciatura em Engenharia Informática</h3>
+            <div class="org">
+              Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa
+            </div>
+            <p>
+              Formação focada em algoritmos, sistemas, programação e engenharia
+              de software, com competências desenvolvidas em Java, Python, C,
+              OCaml, SQL, Assembly e Docker.
+            </p>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-date">2022</div>
+            <h3>Intercâmbio Erasmus</h3>
+            <div class="org">Polónia</div>
+            <p>
+              Experiência de estudo internacional que reforçou autonomia,
+              adaptabilidade e trabalho em ambientes multiculturais.
+            </p>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-date">Set 2019 — Jul 2022</div>
+            <h3>Ensino Secundário, Informática de Gestão</h3>
+            <div class="org">Escola Profissional do Pico</div>
+            <p>
+              Base em sistemas de informação, com primeiro contacto com
+              desenvolvimento web (HTML5, CSS) e programação (PHP), além de
+              Microsoft Office.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="faq">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div class="eyebrow">FAQ</div>
+          <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="faq">
+          <div class="faq-item reveal">
+            <div class="faq-q">
+              Estás disponível para estágio? <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="faq-a">
+              <p>
+                Sim. Vou concluir a licenciatura em 2027 e disponível para
+                estágios curriculares, extracurriculares ou projetos part-time
+                compatíveis com o horário académico.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-q">
+              Em que áreas tens mais interesse? <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="faq-a">
+              <p>
+                Desenvolvimento web (frontend e backend) e sistemas, com
+                curiosidade crescente por infraestrutura e ferramentas como
+                Docker.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-q">
+              Como posso entrar em contacto? <i class="fa-solid fa-plus"></i>
+            </div>
+            <div class="faq-a">
+              <p>
+                O melhor caminho é através do LinkedIn ou do email indicado na
+                secção de contacto abaixo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacto">
+      <div class="wrap">
+        <div class="final-cta reveal">
+          <h2>Vamos conversar sobre a tua próxima contratação?</h2>
+          <p>
+            Estou disponível para estágios e oportunidades júnior a partir de
+            já. Envia-me uma mensagem — respondo rápido.
+          </p>
+          <div class="cta-actions">
+            <a href="mailto:79lucaspereira@email.com" class="btn btn-primary"
+              >Enviar email <i class="fa-solid fa-paper-plane"></i></a
+            ><a
+              href="https://www.linkedin.com/in/lucas-pereira-2004-/"
+              target="_blank"
+              class="btn btn-outline"
+              >Ver LinkedIn <i class="fa-brands fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="wrap foot-row">
+        <div>© 2026 Lucas Pereira. Todos os direitos reservados.</div>
+        <div class="foot-social">
+          <a
+            href="https://www.linkedin.com/in/lucas-pereira-2004-/"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin"></i></a
+          ><a href="https://github.com/lnpereira68606"
+            ><i class="fa-brands fa-github"></i></a
+          ><a href="mailto:79lucaspereira@email.com"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/webgl.js"></script>
+  </body>
+</html>
